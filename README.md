@@ -24,7 +24,7 @@ Woodpecker:
 steps:
   hadolint:
     depends_on: []
-    image: kokuwaio/hadolint:v2.16.1
+    image: kokuwaio/hadolint:v2.17.0
     settings:
       strict-labels: true
       format: json
@@ -40,7 +40,7 @@ hadolint:
   needs: []
   stage: lint
   image:
-    name: kokuwaio/hadolint:v2.16.1
+    name: kokuwaio/hadolint:v2.17.0
     entrypoint: [""]
   script: [/usr/local/bin/entrypoint.sh]
   variables:
